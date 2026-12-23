@@ -1,0 +1,32 @@
+﻿ASSISTENTE IA PARA NOTEPAD++
+Leia com as setas. Este texto também fica na pasta do plugin.
+
+1. ABRIR
+Abra o Notepad++. O assistente fica no menu Plugins, Assistente IA.
+
+2. COLOCAR A CHAVE (só uma vez)
+Crie a sua chave grátis em console.groq.com, na parte API Keys.
+No menu Plugins, Assistente IA, escolha Configurar chaves.
+Cole no primeiro campo com Ctrl+V e aperte Enter. O campo do Gemini é opcional.
+Não passe a sua chave para ninguém.
+
+3. USAR
+Selecione um texto. Ctrl+A pega tudo.
+Ctrl+Shift+F9: corrigir ortografia.
+Ctrl+Shift+F10: organizar.
+Ctrl+Shift+F11: melhorar.
+Ctrl+Shift+F12: resumir.
+Um bipe: começou. Dois bipes subindo: pronto.
+Ctrl+Z desfaz. Confira sempre o resultado, porque a IA pode errar.
+
+4. CÓDIGO ABERTO
+O plugin é grátis e o código é aberto, com licença MIT.
+Página do projeto: https://martimpcctrl.github.io/AssistenteIA-NotepadPlusPlus/
+Código: https://github.com/martimpcctrl/AssistenteIA-NotepadPlusPlus
+Também dá para abrir pelo menu Plugins, Assistente IA, Abrir a página do projeto.
+
+5. REMOVER
+Configurações do Windows, Aplicativos, Aplicativos instalados, Assistente IA para Notepad++.
+
+CUIDADO
+O texto selecionado vai pela internet para o Groq ou para o Google. Não use com senhas nem dados pessoais.

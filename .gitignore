@@ -1,0 +1,4 @@
+saida/
+*.o
+*.chave
+config.json

@@ -1,0 +1,18 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+IDD_CHAVES DIALOGEX 0, 0, 300, 112
+STYLE DS_MODALFRAME | DS_CENTER | DS_SHELLFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Chaves do Assistente IA"
+FONT 9, "Segoe UI"
+{
+  LTEXT "", IDC_L1, 8, 8, 284, 10
+  EDITTEXT IDC_E1, 8, 20, 284, 14, ES_PASSWORD | ES_AUTOHSCROLL
+  LTEXT "", IDC_L2, 8, 44, 284, 10
+  EDITTEXT IDC_E2, 8, 56, 284, 14, ES_PASSWORD | ES_AUTOHSCROLL
+  DEFPUSHBUTTON "&Salvar", IDOK, 8, 88, 60, 16
+  PUSHBUTTON "&Cancelar", IDCANCEL, 76, 88, 60, 16
+}
+1 VERSIONINFO FILEVERSION 2,0,0,0 PRODUCTVERSION 2,0,0,0 FILETYPE 0x2L
+{ BLOCK "StringFileInfo" { BLOCK "041604B0" { VALUE "FileDescription", "Assistente IA para Notepad++" VALUE "FileVersion", "2.0" VALUE "ProductName", "Assistente IA" VALUE "ProductVersion", "2.0" } }
+  BLOCK "VarFileInfo" { VALUE "Translation", 0x416, 1200 } }
